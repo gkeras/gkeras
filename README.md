@@ -1,4 +1,4 @@
-##Hi, I'm Marco Salas (@gkeras)
+## Hi, I'm Marco Salas (@gkeras)
 
 I am a software developer focused on **web application development** and **data science**.
 
