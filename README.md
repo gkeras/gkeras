@@ -10,7 +10,7 @@ I am a software developer focused on **web application development** and **data 
 - **Looking For:** Internships, collaborative projects, and open-source opportunities
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/msalas-zeg/) · [Email](mailto:msalasze@gmail.com)
 
-## Github Stats
+### Github Stats
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=gkeras&theme=kanagawa-paper)](https://git.io/streak-stats)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gkeras&layout=compact)
