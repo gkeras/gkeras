@@ -13,4 +13,4 @@ I am a software developer focused on **web application development** and **data 
 ## Github Stats
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=gkeras&theme=kanagawa-paper)](https://git.io/streak-stats)
 
-[![gkeras's GitHub stats](https://github-readme-stats.vercel.app/api?username=gkeras)](https://github.com/anuraghazra/github-readme-stats)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gkeras&layout=compact)
