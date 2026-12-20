@@ -14,5 +14,5 @@ I am a software developer focused on **web application development** and **data 
   <a href="[TU_URL_STREAK_STATS]">
     <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=gkeras&theme=kanagawa-paper&hide_border=true" alt="GitHub Streak" />
   </a>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkeras)](https://github-readme-stats.vercel.app/api/top-langs/?username=gkeras&layout=compact&theme=transparent&hide_border=true" alt="Top Langs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkeras&layout=compact&theme=transparent&hide_border=true" alt="Top Langs" />
 </p>
